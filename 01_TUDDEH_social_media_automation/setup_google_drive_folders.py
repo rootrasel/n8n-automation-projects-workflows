@@ -11,6 +11,8 @@ import json
 import struct
 from PIL import Image, ImageDraw, ImageFont
 
+import utils.transport
+import utils.session
 BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "TUDDEH_Social_Automation")
 
 def create_valid_mp4(filepath, size_bytes=1024 * 600, duration_sec=5):
